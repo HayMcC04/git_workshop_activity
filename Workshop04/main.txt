@@ -8,7 +8,7 @@ Psuedo code starts below:
 
 // Instantiate high level and set clock frequency
 
-set CLOCK to 50 Hz
+update CLOCK to 50 Hz
 
 
 // Complete some polling task
@@ -18,3 +18,5 @@ set CLOCK to 50 Hz
 
 
 << Completed the feature >> // Ben to commit the changes
+
+<<Polling task>> // Hayman fixed polling task
